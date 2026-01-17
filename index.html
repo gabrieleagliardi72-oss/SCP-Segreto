@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCP Segreto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>SCP Segreto</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#scp">SCP</a></li>
+                <li><a href="#avvisi">Avvisi</a></li>
+                <li><a href="#area-riservata">Area Riservata</a></li>
+                <li><a href="#contatti">Contatti</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Benvenuto nella Fondazione SCP</h2>
+        <p>Proteggiamo l'umanità dagli oggetti e fenomeni anomali. Registrati per accedere all’area riservata.</p>
+    </section>
+
+    <section id="scp">
+        <h2>Archivio SCP</h2>
+        <div id="scp-list" class="scp-list"></div>
+        <button id="carica-piu">Carica altri SCP</button>
+    </section>
+
+    <section id="avvisi">
+        <h2>Avvisi e Notifiche</h2>
+        <div id="notifiche" class="notifiche"></div>
+    </section>
+
+    <section id="area-riservata">
+        <h2>Area Riservata</h2>
+        <div id="login-form">
+            <h3>Login</h3>
+            <input type="text" id="login-username" placeholder="Username">
+            <input type="password" id="login-password" placeholder="Password">
+            <button id="login-btn">Accedi</button>
+            <p>oppure <span id="show-register">Registrati</span></p>
+        </div>
+
+        <div id="register-form" class="hidden">
+            <h3>Registrazione</h3>
+            <input type="text" id="register-username" placeholder="Username">
+            <input type="password" id="register-password" placeholder="Password">
+            <button id="register-btn">Registrati</button>
+            <p>oppure <span id="show-login">Accedi</span></p>
+        </div>
+
+        <div id="welcome" class="hidden">
+            <h3>Benvenuto, <span id="user-name"></span></h3>
+            <button id="logout-btn">Logout</button>
+        </div>
+    </section>
+
+    <section id="contatti">
+        <h2>Contatti / Info</h2>
+        <p>Email: segreto@scp.org</p>
+        <p>Missione: Contenere e studiare fenomeni anomali.</p>
+    </section>
+
+    <div id="popup" class="popup hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
